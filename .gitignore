@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.rag/
+.venv/
+venv/
+qdrant_db/
+qdrant_db_backup/
+__pycache__/
+*.pyc
